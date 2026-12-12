@@ -22,27 +22,30 @@
 <main>
 
 <style>
-.chero{position:relative;margin:6px clamp(12px,3vw,30px) 0;height:clamp(300px,52vh,520px)}
-.chero img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
-.cbody{position:relative;padding:40px 0 30px;min-height:780px}
-.deco{position:absolute;top:30px;width:260px;height:720px}
-.deco.l{left:max(0px,calc(50% - 560px))}.deco.r{right:max(0px,calc(50% - 560px))}
-@media(max-width:900px){.deco{display:none}}
-.day{font-size:clamp(40px,7vw,56px);line-height:1.1;margin:0}
-.cbody p{font-style:italic;font-weight:400;margin:.15em 0}
+.cbody{position:relative;padding:30px 0 40px;min-height:820px}
+.deco{position:absolute;top:10px;width:260px;height:720px}
+.deco.l{left:max(0px,calc(50% - 600px))}.deco.r{right:max(0px,calc(50% - 600px))}
+@media(max-width:980px){.deco{display:none}}
+.cbody .wrap{max-width:660px}
+
+.cbody h3{font:600 clamp(20px,2.4vw,24px) "Cormorant Garamond",serif;letter-spacing:.08em;margin:34px 0 8px}
+.cbody p{font:italic 400 clamp(19px,2.2vw,22px)/1.55 "Cormorant Garamond",serif;letter-spacing:.03em;margin:0 0 .7em;text-wrap:balance}
+.cbody .day{font:400 clamp(50px,8vw,72px)/1.1 "Pinyon Script",cursive;letter-spacing:0;margin:0 0 4px}
+.cbody .small{font-size:clamp(16px,1.8vw,18px);margin-top:44px;opacity:.9}
 </style>
-<div class="chero rounded"><img src="img/Antonia%20%20Pablo-61.jpg" alt="Antonia y Pablo brindando"><h1 class="overlay-title">¡A celebrar!</h1></div>
 <section class="cbody center">
   <svg class="deco l" viewBox="0 0 260 720" aria-hidden="true"><g transform="translate(90 120) rotate(-18) scale(1)" fill="none" stroke="#7d0d22" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M-6 -46 h12 v14 q12 8 12 22 v50 h-36 v-50 q0 -14 12 -22z M-12 4 h24 v20 h-24z"/></g><g transform="translate(230 190) rotate(10) scale(1)" fill="none" stroke="#7d0d22" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M0 12 C-22 -4 -14 -22 0 -10 C14 -22 22 -4 0 12z"/></g><g transform="translate(120 330) rotate(0) scale(1.2)" fill="none" stroke="#7d0d22" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="-9" cy="4" r="14"/><circle cx="9" cy="4" r="14"/><path d="M-4 -14 l4 -8 l4 8z"/></g><g transform="translate(60 520) rotate(-12) scale(1.1)" fill="none" stroke="#7d0d22" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M-14 -30 h28 q0 30 -14 34 q-14 -4 -14 -34z M0 4 v26 M-12 30 h24 M-11 -20 h22"/></g><g transform="translate(200 640) rotate(14) scale(1)" fill="none" stroke="#7d0d22" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -36 C14 -36 18 -10 22 8 C26 30 12 38 0 38 C-12 38 -26 30 -22 8 C-18 -10 -14 -36 0 -36z M0 6 m-9 0 a9 10 0 1 0 18 0 a9 10 0 1 0 -18 0 M0 -36 q4 -8 10 -10"/></g></svg>
   <svg class="deco r" viewBox="0 0 260 720" aria-hidden="true"><g transform="translate(120 80) rotate(0) scale(1)" fill="none" stroke="#7d0d22" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle r="14"/><path d="M0 -20 v-10" transform="rotate(0)"/><path d="M0 -20 v-10" transform="rotate(30)"/><path d="M0 -20 v-10" transform="rotate(60)"/><path d="M0 -20 v-10" transform="rotate(90)"/><path d="M0 -20 v-10" transform="rotate(120)"/><path d="M0 -20 v-10" transform="rotate(150)"/><path d="M0 -20 v-10" transform="rotate(180)"/><path d="M0 -20 v-10" transform="rotate(210)"/><path d="M0 -20 v-10" transform="rotate(240)"/><path d="M0 -20 v-10" transform="rotate(270)"/><path d="M0 -20 v-10" transform="rotate(300)"/><path d="M0 -20 v-10" transform="rotate(330)"/></g><g transform="translate(60 250) rotate(8) scale(1.1)" fill="none" stroke="#7d0d22" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M-30 -30 h22 q0 24 -11 28 q-11 -4 -11 -28z M-19 -2 v24 M-28 22 h18 M8 -34 h22 q0 24 -11 28 q-11 -4 -11 -28z M19 -6 v24 M10 18 h18 M-8 -40 l4 -8 M0 -42 l0 -9 M8 -40 l-3 -8"/></g><g transform="translate(140 420) rotate(0) scale(1)" fill="none" stroke="#7d0d22" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M-30 30 Q0 0 30 -30"/><path d="M-24 24 q-10 -10 -2 -16 q6 8 2 16z M-20 20 q10 6 14 -2 q-8 -6 -14 2z"/><path d="M-12 12 q-10 -10 -2 -16 q6 8 2 16z M-8 8 q10 6 14 -2 q-8 -6 -14 2z"/><path d="M0 0 q-10 -10 -2 -16 q6 8 2 16z M4 -4 q10 6 14 -2 q-8 -6 -14 2z"/><path d="M12 -12 q-10 -10 -2 -16 q6 8 2 16z M16 -16 q10 6 14 -2 q-8 -6 -14 2z"/><path d="M24 -24 q-10 -10 -2 -16 q6 8 2 16z M28 -28 q10 6 14 -2 q-8 -6 -14 2z"/></g><g transform="translate(70 560) rotate(-14) scale(0.9)" fill="none" stroke="#7d0d22" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M0 12 C-22 -4 -14 -22 0 -10 C14 -22 22 -4 0 12z"/></g><g transform="translate(150 650) rotate(0) scale(1)" fill="none" stroke="#7d0d22" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M-5 -10 h10 v44 h-10z M0 -10 v-6 M0 -16 q-6 -8 0 -16 q6 8 0 16z M-12 34 h24"/></g></svg>
   <div class="wrap">
     <p class="day script">Sábado 1 de mayo</p>
     <h3>La ceremonia</h3>
-    <p>Daremos el sí a las 12:00 del mediodía,</p>
-    <p>en Casona Boco, en el corazón del valle de Quillota.</p>
+    <p>El novio estará esperando a la novia en el altar a las 12:00 horas del mediodía, y la novia hará su entrada nupcial a las 12:05 aproximadamente, en los jardines de la hermosa Casona Boco.</p>
+    <p>Te invitamos a que puedas llegar al lugar a las 11:30 horas de la mañana.</p>
+    <h3>El inicio de nuestra historia</h3>
+    <p>Con ustedes, y ya siendo uno tras dar el sí, los acogedores espacios de Boco nos harán una introducción a la celebración, la buena comida y las diferentes emociones presentes en ese día.</p>
     <h3>El término</h3>
-    <p>Celebraremos juntos hasta las 20:00 horas.</p>
-    <p>¡Prepárense para disfrutar todo el día con nosotros!</p>
+    <p>Celebraremos juntos hasta las 19:00 horas. ¡Prepárense para disfrutar ese día con nosotros!</p>
+    <p class="small">*Adoramos a sus pequeños, pero hemos decidido que nuestro matrimonio sea un evento solo para adultos, para que todos (especialmente mamás y papás) puedan relajarse y disfrutar cada momento.*</p>
   </div>
 </section>
 
