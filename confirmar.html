@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confirmar · Antonia & Pablo</title>
+<meta name="claude:search" content="Sitio de invitación de matrimonio en español con varias páginas: bienvenida, celebración, ubicación con mapa ilustrado, código de vestimenta, regalos y confirmación de asistencia. Estilo elegante en crema y burdeos con fotos en blanco y negro y títulos manuscritos.">
+<meta property="og:title" content="Antonia & Pablo · 01.07.27">
+<meta property="og:description" content="Te invitamos a nuestro matrimonio el jueves 1 de julio de 2027 en Casona Boco, Quillota.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://pablobravohe.github.io/img/Antonia%20%20Pablo-10.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="name" href="index.html">ANTONIA &amp; PABLO</a>
+  <nav aria-label="Secciones"><a href="index.html">Bienvenidos</a><a href="celebracion.html">Celebración</a><a href="ubicacion.html">Ubicación</a><a href="vestimenta.html">Código de vestimenta</a><a href="regalos.html">Regalos</a><a href="confirmar.html" aria-current="page">Confirmar</a></nav>
+</header>
+<main>
+
+<style>
+form{display:grid;gap:16px;max-width:520px;margin:28px auto 0;text-align:start}
+label{display:grid;gap:6px;font:600 14px "Cormorant Garamond",serif;letter-spacing:.08em;text-transform:uppercase}
+input,select,textarea{font:400 18px "Cormorant Garamond",serif;padding:12px;border:1px solid #d9c3b8;border-radius:10px;background:#fff;color:var(--acc);min-height:48px;width:100%}
+.radios{display:flex;gap:10px;flex-wrap:wrap}
+.radios label{flex:1 1 180px;display:flex;align-items:center;gap:10px;border:1px solid #d9c3b8;border-radius:10px;padding:12px;text-transform:none;letter-spacing:0;font:400 18px "Cormorant Garamond",serif;cursor:pointer;background:#fff}
+.radios input{width:20px;min-height:20px;accent-color:var(--acc)}
+#out{display:none}
+</style>
+<section class="center wrap" style="padding-top:20px">
+  <p class="it" style="font-size:22px;font-weight:400;margin:0">Nos encantaría saber si vienes.</p>
+  <p class="it" style="font-size:22px;font-weight:400;margin:0 0 22px">Por favor confirma tu asistencia lo antes posible.</p>
+  <button class="btn" id="open" type="button">Confirmar</button>
+  <form id="f" hidden>
+    <label>Nombre y apellido<input id="nm" required autocomplete="name"></label>
+    <div class="radios" role="radiogroup" aria-label="Asistencia">
+      <label><input type="radio" name="as" value="Sí, asistiré" checked>Sí, ahí estaré</label>
+      <label><input type="radio" name="as" value="No podré asistir">No podré ir</label>
+    </div>
+    <label>Número de personas<select id="np"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+    <label>Restricciones alimentarias<input id="rs" placeholder="Vegetariano, celíaco, alergias…"></label>
+    <label>Mensaje para los novios<textarea id="ms" rows="3"></textarea></label>
+    <button class="btn" type="submit" style="justify-self:center">Enviar confirmación</button>
+  </form>
+  <div id="out">
+    <p class="it" style="font-size:20px;margin-top:26px">¡Gracias! Envía tu confirmación por WhatsApp a Antonia o a Pablo:</p>
+    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+      <a class="btn" id="waA" href="#">A Antonia</a>
+      <a class="btn" id="waP" href="#">A Pablo</a>
+    </div>
+    <p class="note">Antonia: +56 9 8247 8706 · Pablo: +1 (203) 687-2771</p>
+  </div>
+  <svg viewBox="0 0 520 230" aria-hidden="true" style="width:min(520px,92%);height:auto;display:block;margin:34px auto 0">
+<g fill="none" stroke="#7d0d22" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M40 90 H480"/>
+  <path d="M40 90 Q30 150 22 200 Q60 214 100 200 Q140 214 180 200 Q220 214 260 200 Q300 214 340 200 Q380 214 420 200 Q460 214 498 200 Q490 150 480 90"/>
+  <path d="M80 92 Q120 150 160 92 M200 92 Q240 150 280 92 M320 92 Q360 150 400 92 M440 92 Q460 130 480 96"/>
+  <path d="M100 120 V200 M220 120 V200 M340 120 V200 M450 120 V200" stroke-width="1"/>
+</g>
+<g transform="translate(90 46) rotate(0) scale(0.9)" fill="none" stroke="#7d0d22" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M-5 -10 h10 v44 h-10z M0 -10 v-6 M0 -16 q-6 -8 0 -16 q6 8 0 16z M-12 34 h24"/></g><g transform="translate(150 62) rotate(0) scale(0.7)" fill="none" stroke="#7d0d22" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M-14 -30 h28 q0 30 -14 34 q-14 -4 -14 -34z M0 4 v26 M-12 30 h24 M-11 -20 h22"/></g><g transform="translate(200 54) rotate(0) scale(0.75)" fill="none" stroke="#7d0d22" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M-6 -46 h12 v14 q12 8 12 22 v50 h-36 v-50 q0 -14 12 -22z M-12 4 h24 v20 h-24z"/></g><g transform="translate(270 58) rotate(0) scale(0.75)" fill="none" stroke="#7d0d22" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M-30 -30 h22 q0 24 -11 28 q-11 -4 -11 -28z M-19 -2 v24 M-28 22 h18 M8 -34 h22 q0 24 -11 28 q-11 -4 -11 -28z M19 -6 v24 M10 18 h18 M-8 -40 l4 -8 M0 -42 l0 -9 M8 -40 l-3 -8"/></g><g transform="translate(340 62) rotate(0) scale(0.7)" fill="none" stroke="#7d0d22" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M-14 -30 h28 q0 30 -14 34 q-14 -4 -14 -34z M0 4 v26 M-12 30 h24 M-11 -20 h22"/></g><g transform="translate(420 46) rotate(0) scale(0.9)" fill="none" stroke="#7d0d22" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M-5 -10 h10 v44 h-10z M0 -10 v-6 M0 -16 q-6 -8 0 -16 q6 8 0 16z M-12 34 h24"/></g><g transform="translate(260 150) rotate(0) scale(0.9)" fill="none" stroke="#7d0d22" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M0 12 C-22 -4 -14 -22 0 -10 C14 -22 22 -4 0 12z"/></g>
+</svg>
+</section>
+<script>
+{
+  const f = document.getElementById("f");
+  document.getElementById("open").addEventListener("click", e => { f.hidden = false; e.currentTarget.hidden = true; document.getElementById("nm").focus(); });
+  f.addEventListener("submit", e => {
+    e.preventDefault();
+    const g = id => document.getElementById(id).value.trim();
+    const as = document.querySelector("input[name=as]:checked").value;
+    const txt = `¡Hola Antonia y Pablo! Confirmación de matrimonio:\nNombre: ${g("nm")}\nAsistencia: ${as}\nPersonas: ${g("np")}` + (g("rs") ? `\nRestricciones: ${g("rs")}` : "") + (g("ms") ? `\nMensaje: ${g("ms")}` : "");
+    const q = encodeURIComponent(txt);
+    document.getElementById("waA").href = `https://wa.me/56982478706?text=${q}`;
+    document.getElementById("waP").href = `https://wa.me/12036872771?text=${q}`;
+    f.hidden = true;
+    const out = document.getElementById("out"); out.style.display = "block"; out.scrollIntoView({block:"center"});
+  });
+}
+</script>
+
+</main>
+<footer></footer>
+</body>
+</html>
