@@ -12,7 +12,7 @@ a{color:inherit}
 header{text-align:center;padding:46px 16px 34px;background:var(--bg)}
 header .name{display:inline-block;font:500 clamp(26px,4.4vw,38px)/1.1 "Cormorant Garamond",serif;letter-spacing:.14em;text-decoration:none;color:var(--acc)}
 nav{display:flex;flex-wrap:wrap;justify-content:space-around;gap:4px 18px;max-width:1000px;margin:26px auto 0}
-nav a{font:600 13px "Cormorant Garamond",serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;padding:8px 2px}
+nav a{font:600 clamp(15px,1.6vw,18px) "Cormorant Garamond",serif;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;padding:8px 4px}
 nav a:hover{color:var(--blue)}
 nav a[aria-current]{color:var(--blue)}
 footer{border-top:6px solid var(--blue);height:40px;margin-top:40px}
