@@ -9,9 +9,9 @@ a{color:inherit}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 
 /* header */
-header{text-align:center;padding:26px 12px 10px;background:var(--bg)}
+header{text-align:center;padding:46px 16px 34px;background:var(--bg)}
 header .name{display:inline-block;font:500 clamp(26px,4.4vw,38px)/1.1 "Cormorant Garamond",serif;letter-spacing:.14em;text-decoration:none;color:var(--acc)}
-nav{display:flex;flex-wrap:wrap;justify-content:space-around;gap:4px 18px;max-width:1000px;margin:18px auto 0}
+nav{display:flex;flex-wrap:wrap;justify-content:space-around;gap:4px 18px;max-width:1000px;margin:26px auto 0}
 nav a{font:600 13px "Cormorant Garamond",serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;padding:8px 2px}
 nav a:hover{color:var(--blue)}
 nav a[aria-current]{color:var(--blue)}
