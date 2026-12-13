@@ -36,6 +36,9 @@
 .dress .cover{position:absolute;inset:0;z-index:2}
 .dress .overlay-title{z-index:1}
 .dress div:hover::after,.dress div:active::after{opacity:1}
+.dress div{overflow:hidden;isolation:isolate;-webkit-mask-image:-webkit-radial-gradient(white,black);-webkit-tap-highlight-color:transparent}
+.dress div::after,.dress .cover{border-radius:inherit}
+.dress .cover{-webkit-tap-highlight-color:transparent;outline:none}
 @media(max-width:820px){.dcode .sub{white-space:normal}}
 @media(max-width:600px){.dress{grid-template-columns:minmax(0,1fr)}}
 </style>
