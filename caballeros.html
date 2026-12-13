@@ -29,10 +29,18 @@
 .gal{columns:5 200px;column-gap:14px;text-align:left}
 .gal figure{break-inside:avoid;margin:0 0 14px;border-radius:14px;overflow:hidden}
 .gal img{width:100%;height:auto;display:block}
+.gal .cr{position:relative}
+.gal .cr img{position:absolute;max-width:none;height:auto}
+.gal figure img{transition:transform .5s ease}
+.gal figure:hover img{transform:scale(1.05)}
+.js .gal figure{opacity:0;transform:translateY(70px);transition:transform .9s cubic-bezier(.13,.78,.53,.92),opacity .9s ease}
+.js .gal figure.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.js .gal figure{opacity:1;transform:none;transition:none}}
 .gal .ph{display:flex;align-items:center;justify-content:center;background:rgba(125,13,34,.06);border:1px dashed rgba(125,13,34,.25);border-radius:14px;color:rgba(125,13,34,.45);font:italic 16px "Cormorant Garamond",serif}
 .insp .back{display:inline-block;margin-top:64px;font:600 14px "Cormorant Garamond",serif;letter-spacing:.2em;color:inherit;text-decoration:none}
 @media(max-width:600px){.gal{columns:2;column-gap:10px}.gal figure{margin-bottom:10px}}
 </style>
+<script>document.documentElement.classList.add("js")</script>
 <section class="insp">
   <h1>Caballeros</h1>
   <div class="intro">
@@ -42,6 +50,7 @@
   <div class="gal"><figure class="ph" style="aspect-ratio:3/4">foto</figure><figure class="ph" style="aspect-ratio:4/5">foto</figure><figure class="ph" style="aspect-ratio:2/3">foto</figure><figure class="ph" style="aspect-ratio:3/4">foto</figure><figure class="ph" style="aspect-ratio:1/1">foto</figure><figure class="ph" style="aspect-ratio:4/5">foto</figure><figure class="ph" style="aspect-ratio:2/3">foto</figure><figure class="ph" style="aspect-ratio:3/4">foto</figure><figure class="ph" style="aspect-ratio:4/5">foto</figure><figure class="ph" style="aspect-ratio:2/3">foto</figure></div>
   <a class="back" href="vestimenta.html">← VOLVER A DRESS CODE</a>
 </section>
+<script>(function(){var io=new IntersectionObserver(function(es){var n=0;es.forEach(function(e){if(e.isIntersecting){e.target.style.transitionDelay=(n++*90)+"ms";e.target.classList.add("in");io.unobserve(e.target)}})},{rootMargin:"0px 0px -6% 0px"});document.querySelectorAll(".gal figure").forEach(function(f){io.observe(f)})})()</script>
 
 </main>
 <footer></footer>
