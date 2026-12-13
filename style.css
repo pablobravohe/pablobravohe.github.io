@@ -29,3 +29,17 @@ h3{font:600 21px "Cormorant Garamond",serif;letter-spacing:.06em;text-transform:
 .overlay-title{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;margin:0;padding:0 12px;font:400 clamp(54px,11vw,128px)/1 "Pinyon Script",cursive;color:#9b1028;text-align:center;transform:rotate(-4deg);pointer-events:none}
 .rounded{border-radius:18px;overflow:hidden}
 [hidden]{display:none!important}
+
+/* menú en teléfono */
+.menu-btn{display:none}
+@media(max-width:700px){
+  .menu-btn{display:inline-flex;align-items:center;gap:12px;margin:20px auto 0;padding:8px 14px;background:none;border:0;color:inherit;font:600 15px "Cormorant Garamond",serif;letter-spacing:.22em;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .menu-btn i{position:relative;display:inline-block;width:22px;height:1.6px;background:currentColor;transition:background .2s}
+  .menu-btn i::before,.menu-btn i::after{content:"";position:absolute;left:0;width:22px;height:1.6px;background:currentColor;transition:transform .25s,top .25s}
+  .menu-btn i::before{top:-7px}.menu-btn i::after{top:7px}
+  header.open .menu-btn i{background:transparent}
+  header.open .menu-btn i::before{top:0;transform:rotate(45deg)}
+  header.open .menu-btn i::after{top:0;transform:rotate(-45deg)}
+  header nav{display:none!important}
+  header.open nav{display:flex!important;flex-direction:column;align-items:center;gap:16px;margin:18px auto 4px}
+}
