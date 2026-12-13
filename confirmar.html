@@ -22,8 +22,9 @@
 <main>
 
 <style>
-form{display:grid;gap:16px;max-width:520px;margin:28px auto 0;text-align:start}
-label{display:grid;gap:6px;font:600 14px "Cormorant Garamond",serif;letter-spacing:.08em;text-transform:uppercase}
+form{display:grid;gap:26px;max-width:520px;margin:40px auto 0;text-align:start}
+.ind{margin:0;text-align:center;font:italic 400 18px "Cormorant Garamond",serif;opacity:.85}
+label{display:grid;gap:10px;font:600 14px "Cormorant Garamond",serif;letter-spacing:.08em;text-transform:uppercase}
 input,select,textarea{font:400 18px "Cormorant Garamond",serif;padding:12px;border:1px solid #d9c3b8;border-radius:10px;background:#fff;color:var(--acc);min-height:48px;width:100%}
 .radios{display:flex;gap:10px;flex-wrap:wrap}
 .radios label{flex:1 1 180px;display:flex;align-items:center;gap:10px;border:1px solid #d9c3b8;border-radius:10px;padding:12px;text-transform:none;letter-spacing:0;font:400 18px "Cormorant Garamond",serif;cursor:pointer;background:#fff}
@@ -35,15 +36,15 @@ input,select,textarea{font:400 18px "Cormorant Garamond",serif;padding:12px;bord
   <p class="it" style="font-size:clamp(22px,2.4vw,26px);font-weight:600;margin:0 0 26px;line-height:1.35">Por favor confirma tu asistencia lo antes posible.</p>
   <button class="btn" id="open" type="button">Confirmar</button>
   <form id="f" hidden>
+    <p class="ind">La confirmación es individual: cada invitado completa su propio formulario.</p>
     <label>Nombre y apellido<input id="nm" required autocomplete="name"></label>
     <div class="radios" role="radiogroup" aria-label="Asistencia">
       <label><input type="radio" name="as" value="Sí, asistiré" checked>Sí, ahí estaré</label>
       <label><input type="radio" name="as" value="No podré asistir">No podré ir</label>
     </div>
-    <label>Número de personas<select id="np"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
     <label>Restricciones alimentarias<input id="rs" placeholder="Vegetariano, celíaco, alergias…"></label>
     <label>Mensaje para los novios<textarea id="ms" rows="3"></textarea></label>
-    <button class="btn" type="submit" style="justify-self:center">Enviar confirmación</button>
+    <button class="btn" type="submit" style="justify-self:center;margin-top:6px">Enviar confirmación</button>
   </form>
   <div id="out">
     <p class="it" style="font-size:20px;margin-top:26px">¡Gracias! Envía tu confirmación por WhatsApp a Antonia o a Pablo:</p>
@@ -63,7 +64,7 @@ input,select,textarea{font:400 18px "Cormorant Garamond",serif;padding:12px;bord
     e.preventDefault();
     const g = id => document.getElementById(id).value.trim();
     const as = document.querySelector("input[name=as]:checked").value;
-    const txt = `¡Hola Antonia y Pablo! Confirmación de matrimonio:\nNombre: ${g("nm")}\nAsistencia: ${as}\nPersonas: ${g("np")}` + (g("rs") ? `\nRestricciones: ${g("rs")}` : "") + (g("ms") ? `\nMensaje: ${g("ms")}` : "");
+    const txt = `¡Hola Antonia y Pablo! Confirmación de matrimonio:\nNombre: ${g("nm")}\nAsistencia: ${as}` + (g("rs") ? `\nRestricciones: ${g("rs")}` : "") + (g("ms") ? `\nMensaje: ${g("ms")}` : "");
     const q = encodeURIComponent(txt);
     document.getElementById("waA").href = `https://wa.me/56982478706?text=${q}`;
     document.getElementById("waP").href = `https://wa.me/12036872771?text=${q}`;
