@@ -35,6 +35,7 @@
 .gal .cr img{position:absolute;max-width:none;height:auto}
 .gal figure img{transition:transform .5s ease}
 .gal figure:hover img{transform:scale(1.05)}
+.gal figure{isolation:isolate;-webkit-mask-image:-webkit-radial-gradient(white,black);-webkit-tap-highlight-color:transparent}
 .js .gal figure{opacity:0;transform:translateY(70px);transition:transform .9s cubic-bezier(.13,.78,.53,.92),opacity .9s ease}
 .js .gal figure.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.js .gal figure{opacity:1;transform:none;transition:none}}
