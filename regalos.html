@@ -27,12 +27,13 @@
 .gift::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.6),rgba(0,0,0,.1) 70%)}
 .gift .txt{position:relative;max-width:360px;margin-left:clamp(20px,5vw,60px);padding:40px 0;color:#fff;font-style:italic;font-weight:400;font-size:20px;line-height:1.5}
 .gift .txt p{margin:0 0 1em}
-.gift .vid{display:none}
-@media(max-width:700px){.gift{background:#000!important}.gift::before{display:none}footer{margin-top:0!important}.gift .txt{margin:0 auto;padding:40px 24px;max-width:420px}.gift .vid{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:contain;filter:grayscale(1) brightness(.7) contrast(1.15);opacity:.42;pointer-events:none}.gift .txt{position:relative;z-index:1}}
+.gift{background:#000!important}.gift::before{z-index:1}.gift .txt{z-index:2}
+.gift .vid{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:72% 50%;opacity:.55;pointer-events:none}
+@media(max-width:700px){.gift{background:#000!important}.gift::before{display:none}footer{margin-top:0!important}.gift .txt{margin:0 auto;padding:40px 24px;max-width:420px}.gift .vid{object-position:50% 50%;opacity:.5}.gift .txt{position:relative;z-index:1}}
 .gift .btn{display:flex;align-items:center;justify-content:center;width:100%;box-sizing:border-box;text-align:center}
 </style>
 <section class="gift">
-  <video class="vid" src="img/video-regalos.mp4" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>
+  <video class="vid" src="img/video-regalos-3.mp4" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>
   <div class="txt">
     <p>Su cariño y su presencia ya son el mejor regalo que podríamos pedir.<br>
     Pero si desean acompañarnos con su generosidad en esta hermosa etapa, pueden hacer un aporte aquí, con el medio de pago que prefieran. Nuestro corazón, nuestra luna de miel y nuestro hogar se lo agradecerán muchísimo.</p>
