@@ -33,8 +33,9 @@
 .dcode .lead b{font-weight:600}
 .dcode .sub{font-size:clamp(19px,2.1vw,22px);line-height:1.5;white-space:nowrap}
 .dress .cover{position:absolute;inset:0;z-index:2}
-.dress img{transition:transform .8s ease}
-.dress div:hover img{transform:scale(1.03)}
+.dress .overlay-title{z-index:1}
+.dress div::after{content:"";position:absolute;inset:0;background:#1d7fc4;mix-blend-mode:color;opacity:0;transition:opacity .35s ease;pointer-events:none}
+.dress div:hover::after,.dress div:active::after{opacity:1}
 @media(max-width:820px){.dcode .sub{white-space:normal}}
 @media(max-width:600px){.dress{grid-template-columns:minmax(0,1fr)}}
 </style>
