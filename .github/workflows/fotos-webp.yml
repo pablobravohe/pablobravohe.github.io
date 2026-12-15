@@ -1,0 +1,54 @@
+name: Fotos WebP
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  convertir:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y python3-pil
+      - name: Convertir y validar fotos
+        shell: /usr/bin/python3 {0}
+        run: |
+          import re, os
+          from pathlib import Path
+          from urllib.parse import unquote
+          from PIL import Image, ImageOps
+          results = {}
+          def convert(m):
+              url = m[1]
+              p = Path(unquote(url))
+              assert p.resolve().is_relative_to(Path('img').resolve())
+              out = p.with_suffix('.webp')
+              if p not in results:
+                  assert not out.exists(), out
+                  with Image.open(p) as src:
+                      img = ImageOps.exif_transpose(src).convert('RGB')
+                      img.save(out, 'WEBP', quality=86, method=6, icc_profile=src.info.get('icc_profile', b''))
+                      with Image.open(out) as check:
+                          check.load()
+                          assert check.size == img.size
+                  a, b = p.stat().st_size, out.stat().st_size
+                  if b >= a:
+                      out.unlink()
+                  results[p] = (a, min(a,b))
+              return url.rsplit('.',1)[0]+'.webp' if out.exists() else url
+          for name in ('index.html', 'caballeros.html', 'damas.html'):
+              f = Path(name)
+              html = f.read_bytes().decode()
+              html = re.sub(r'(?<=src=")(img/[^"]+\.jpe?g)(?=")', convert, html, flags=re.I)
+              f.write_bytes(html.encode())
+          assert len(results) == 42, len(results)
+          a,b = map(sum, zip(*results.values()))
+          count = sum(x>y for x,y in results.values())
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as log:
+              print(f'{count} de {len(results)} fotos convertidas. {a} bytes originales, {b} bytes finales.',file=log)
+      - name: Guardar solo los cambios optimizados
+        run: |
+          git add -- index.html caballeros.html damas.html 'img/*.webp'
+          git diff --cached --quiet && exit 0
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Optimizar fotos del inicio y las galerías con WebP'
+          git push origin HEAD:main
